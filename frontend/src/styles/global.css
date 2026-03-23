@@ -1,0 +1,39 @@
+:root {
+  --bg: #f2f7fb;
+  --card: #ffffff;
+  --text: #1f2d3d;
+  --accent: #4b79ff;
+  --accent-2: #8dc6ff;
+  --shallow: #d8e7f5;
+  --danger: #eb5757;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100%;
+}
+
+a {
+  color: #000;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
