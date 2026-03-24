@@ -1,0 +1,6 @@
+Flask==2.3.3
+flask-cors==3.0.10
+pymongo==4.7.0
+dnspython==2.4.2
+Werkzeug==2.3.8
+python-dotenv==1.0.0
