@@ -6,3 +6,5 @@ client = MongoClient(MONGO_URI)
 
 db = client["secure_fps"]
 users_collection = db["users"]
+
+
