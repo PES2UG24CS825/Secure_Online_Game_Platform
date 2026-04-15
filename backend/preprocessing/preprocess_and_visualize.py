@@ -28,7 +28,7 @@ df['activity_intensity'] = (
 df['gameplay_pattern'] = (
     df['Accuracy'] * 0.4 +
     df['Headshot_Ratio'] * 0.3 +
-    df['Aim_Smoothness'] * 0.3
+    df['KDR'] * 0.3
 )
 
 # 🔹 Step 4: Normalization (0–1 scaling)

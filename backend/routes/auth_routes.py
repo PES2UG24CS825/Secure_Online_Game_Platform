@@ -61,7 +61,7 @@ def login():
     try:
         data = request.get_json()
 
-        email = data.get("email")
+        email = data.get("email").strip().lower()
         password = data.get("password")
 
         user = users_collection.find_one({'email': email})
